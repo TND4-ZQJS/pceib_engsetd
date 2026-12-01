@@ -1,0 +1,882 @@
+[
+  {
+    "questionNumber": 1,
+    "question": "In a Liability Insurance policy, the Limit of Indemnity clause states:",
+    "options": {
+      "A": "The maximum liability of the insurer",
+      "B": "The amount which the insured has to bear for each and every claim",
+      "C": "That the insurer can suspend cover until the insured rectifies the matter to the satisfaction of the insurer.",
+      "D": "That the insured shall not repudiate liability"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 2,
+    "question": "The payment of claims under a Public Liability Insurance policy is on a/an:",
+    "options": {
+      "A": "Indemnity Basis",
+      "B": "Occurrence Basis",
+      "C": "First Claim Basis",
+      "D": "Last Claim Basis"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 3,
+    "question": "When a manufacturer or distributor sells their goods to clients, they can include contractual terms to exclude liability for loss arising out of goods which are:",
+    "options": {
+      "A": "proved to be defective while in consumer use.",
+      "B": "damaged due to negligence of the manufacturer or distributor.",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 4,
+    "question": "Which of the following statements about Product Liability Insurance is false?",
+    "options": {
+      "A": "It covers accidental bodily injury",
+      "B": "It is on an aggregate limit basis",
+      "C": "It covers accidental damage to material property before the retroactive date",
+      "D": "It covers expenses of litigation recovered by any claimant against the insured"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 5,
+    "question": "Which of the following types of insurance indemnifies a company against claim payments and legal defence costs?",
+    "options": {
+      "A": "Directors’ and Officers’ Liability Insurance",
+      "B": "Professional Indemnity Insurance",
+      "C": "Product Liability Insurance",
+      "D": "Libel and Slander Insurance"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 6,
+    "question": "All of the following similarities between Directors’ and Officers’ Liability Insurance and Professional Indemnity Insurance is true, except?",
+    "options": {
+      "A": "Both are issued on a “Claims Made Basis”",
+      "B": "Both cover errors and omissions on the performance and duties of managing a company",
+      "C": "Both do not cover libel and slander",
+      "D": "None of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 7,
+    "question": "Which of the following statements about Motor Insurance is false?",
+    "options": {
+      "A": "Proof of motor insurance is required at the time of vehicle registration",
+      "B": "An insurer cannot be sued by a third party unless the third party is a party to the insurance contract",
+      "C": "A driver must produce a valid certificate of insurance at any time as and when required by the police",
+      "D": "All of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 8,
+    "question": "Which type of Private Motor Car Insurance does not cover property damage to third parties?",
+    "options": {
+      "A": "Act Cover",
+      "B": "Comprehensive",
+      "C": "Third-Party Only",
+      "D": "Third-Party, Fire and Theft"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 9,
+    "question": "Which type of Private Motor Car Insurance covers damage to insured’s own motor vehicle?",
+    "options": {
+      "A": "Act Cover",
+      "B": "Comprehensive",
+      "C": "Third-Party Only",
+      "D": "All of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 10,
+    "question": "With a Windscreen Damage extension, the insurer will pay for the cost of windscreen damage of the insured vehicle if:",
+    "options": {
+      "A": "there is no other damage to the insured vehicle besides a windscreen damage",
+      "B": "there is a chip on the windscreen",
+      "C": "repairs are carried out at any manufacturer approved workshop",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 11,
+    "question": "Under Marine Cargo Insurance, which of the following terms explains that: The seller is only responsible for bringing the cargo from his premises to the port?",
+    "options": {
+      "A": "INCOTERMS",
+      "B": "Cost And Freight (CFR)",
+      "C": "Cost, Insurance, Freight (CIF)",
+      "D": "Free on Board (FOB)"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 12,
+    "question": "Which of the following are not provisions or conditions specific to a Theft Insurance Policy?",
+    "options": {
+      "A": "Alteration made to premises",
+      "B": "Unoccupied premises for prolonged period of time",
+      "C": "Hazardous materials stored in premises",
+      "D": "Burglary alarm is in full operation"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 13,
+    "question": "The underwriting information required for Theft Insurance include all of the following except:",
+    "options": {
+      "A": "Type of goods to be insured",
+      "B": "Location where goods are stored",
+      "C": "Experience of staff or caretakers who oversee the goods",
+      "D": "Previous claims experience"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 14,
+    "question": "Which of the following types of extension can be added to Theft Insurance?",
+    "options": {
+      "A": "Kidnap",
+      "B": "Robbery",
+      "C": "Hold-up",
+      "D": "Full Theft Cover"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 15,
+    "question": "Theft Insurance extensions can cover:",
+    "options": {
+      "A": "Mysterious disappearance of inventory",
+      "B": "Non-forcible entry followed by non-violent theft",
+      "C": "Loss due to infidelity of employees",
+      "D": "The first amount of loss shown in the schedule of the policy as the excess"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 16,
+    "question": "Mr Goh wants to insure his stock of luxury goods valued at RM500,000. He chooses to insure RM100,000 on a __________ basis. Therefore in the event where all his goods are stolen, the insurer will pay only RM100,000 for items worth RM500,000.",
+    "options": {
+      "A": "Partial Loss",
+      "B": "Excess Loss",
+      "C": "First Loss",
+      "D": "One-tenth Loss"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 17,
+    "question": "An External Data Media extension of an Electronic Equipment Insurance policy will cover:",
+    "options": {
+      "A": "Any data processing media that is damaged due to unforeseen circumstances",
+      "B": "Any loss of information caused by magnetic fields",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 18,
+    "question": "Which of the following statements correctly describes Loss of Goodwill?",
+    "options": {
+      "A": "Inability to generate any business due to pending restoration of the damaged property",
+      "B": "Loss of customers to competitors owing to the business owner’s inability to meet contract obligations",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 19,
+    "question": "Which of the following statements about Business Interruption Insurance is false?",
+    "options": {
+      "A": "It is complementary to material damage insurance",
+      "B": "It provides protection against losses of the immediate and future earning capacity of the business",
+      "C": "It provides funds to reinstate, replace or repair assets damaged by certain perils",
+      "D": "It is also known as “Consequential Loss” Insurance"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 20,
+    "question": "The standard Business Interruption Insurance policy usually covers all of the following, except:",
+    "options": {
+      "A": "Loss of Gross Profit",
+      "B": "Sprinkler leakage",
+      "C": "Wages",
+      "D": "Boiler explosion"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 21,
+    "question": "Which of the following statements about Business Interruption Insurance is false?",
+    "options": {
+      "A": "Insurance coverage ceases if the interest of the insured ceases (except due to death)",
+      "B": "The insured must notify the insurer, if the rate of premium payable for the material damage insurance covering the property is increased",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 22,
+    "question": "Which of the following commences from the date of loss within the period of insurance cover?",
+    "options": {
+      "A": "Period of cover",
+      "B": "Indemnity period",
+      "C": "Commencement period",
+      "D": "Cover start date"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 23,
+    "question": "Gross Profit = [Turnover + Closing Stock] – [Purchases + Opening Stock + ___________]",
+    "options": {
+      "A": "Uninsured working expenses",
+      "B": "Standing charges",
+      "C": "Payroll",
+      "D": "Interest"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 24,
+    "question": "Which of the following is covered under Contractor’s All Risks (CAR) Insurance?",
+    "options": {
+      "A": "Loss of contract",
+      "B": "Corrosion",
+      "C": "Derangement of construction plant",
+      "D": "Damage to deeds"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 25,
+    "question": "All of the following are similarities between an Erection All Risks (EAR) Insurance and Contractor’s All Risks (CAR) Insurance, except?",
+    "options": {
+      "A": "Both provide financial security",
+      "B": "Both provide cover for testing and commissioning risks",
+      "C": "Both policies involve the principal and the contractor",
+      "D": "Both policies allow for the addition of extensions"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 26,
+    "question": "Machinery Breakdown Insurance provides cover to machinery while it is:",
+    "options": {
+      "A": "working",
+      "B": "at rest",
+      "C": "being dismantled",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 27,
+    "question": "Machinery Breakdown Insurance provides cover for damage due to:",
+    "options": {
+      "A": "Short circuits",
+      "B": "Lack of skills",
+      "C": "Storm",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 28,
+    "question": "Which of the following types of policies is NOT a form of Fidelity Guarantee Insurance?",
+    "options": {
+      "A": "Individual Policy",
+      "B": "Time Policy",
+      "C": "Collective Policy",
+      "D": "Floating Policy"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 29,
+    "question": "Which type of Fidelity Guarantee Insurance stipulates the maximum amount for which the insurer is liable, regardless of the number of faults occurred or the number of employees involved in the default?",
+    "options": {
+      "A": "Floating Policy",
+      "B": "Blanket Policy",
+      "C": "Individual Policy",
+      "D": "Collective Policy"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 30,
+    "question": "Which type of Fidelity Guarantee Insurance is most suitable for a group of employees subdivided into broad categories?",
+    "options": {
+      "A": "Floating Policy",
+      "B": "Blanket Policy",
+      "C": "Individual Policy",
+      "D": "Collective Policy"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 31,
+    "question": "Under a Fidelity Guarantee Insurance policy, the employer ______________ to retain wages belonging to a defaulting employee.",
+    "options": {
+      "A": "has the right",
+      "B": "does not have the right",
+      "C": "is obliged",
+      "D": "is not obliged"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 32,
+    "question": "All of the following, are key underwriting aspects a Fidelity Guarantee (FG) Insurance underwriter will look out for, except:",
+    "options": {
+      "A": "Age of the employees",
+      "B": "Nature of employees job scope",
+      "C": "Portability of the stock",
+      "D": "Value of the stock"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 33,
+    "question": "Which of the following types of insurance covers the loss of the insured’s credit company sales vouchers?",
+    "options": {
+      "A": "Fidelity Guarantee Insurance",
+      "B": "Crime Insurance",
+      "C": "Money Insurance",
+      "D": "Credit Insurance"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 34,
+    "question": "Which of the following is covered under Money Insurance?",
+    "options": {
+      "A": "Money being transported from the insured’s private residence to a bank",
+      "B": "The cost of repairing a damaged safe due to theft",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 35,
+    "question": "When a new insurance contract is formed to replace the old one, it is termed as:",
+    "options": {
+      "A": "Novation",
+      "B": "Renovation",
+      "C": "Revocation",
+      "D": "Rotation"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 36,
+    "question": "Which of the following types of injuries, is covered under Personal Accident Insurance?",
+    "options": {
+      "A": "Injuries not deemed to be caused by accidents",
+      "B": "Injuries sustained while participating in hazardous activities",
+      "C": "Injuries sustained whilst as a passenger on a commercial aircraft",
+      "D": "Injuries sustained in natural disasters"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 37,
+    "question": "Which of the following descriptions about a Cover Note is correct?",
+    "options": {
+      "A": "It is an interim document to the insurance policy",
+      "B": "It records changes in the terms and conditions of the insurance policy",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 38,
+    "question": "Under Motor Insurance, Liability to Third Parties covers all the following, except:",
+    "options": {
+      "A": "Indemnity to an unnamed driver",
+      "B": "Indemnity to the insured while driving a private motor vehicle not belonging to him",
+      "C": "Bodily injury to an employee of the insured",
+      "D": "Expenses and legal costs for defence"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 39,
+    "question": "Which of the following statements about Motor Insurance is true?",
+    "options": {
+      "A": "If the insured fails to report to the insurer with the accident vehicle, the insurer cannot decline the claim",
+      "B": "The insured cannot make a claim against his/her own motor insurer",
+      "C": "Motorists are required to give potential defendants, an opportunity to inspect the damages to their motor vehicles, before the commencement of repairs.",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 40,
+    "question": "Under Motor Insurance, if the insured is claiming against a third party, the insured will need to:",
+    "options": {
+      "A": "request the insurer to inspect the damaged car, before proceeding with repairs",
+      "B": "settle the repair bill, then seek reimbursement from the third-party’s insurer",
+      "C": "seek legal advice, if the third party and their insurer refuse to settle the claims",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 41,
+    "question": "Under Motor Insurance, if a third-party who is involved in an accident, makes a claim against the insured, the insured must:",
+    "options": {
+      "A": "respond to the third-party claim",
+      "B": "inform his insurer of the third-party claim",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 42,
+    "question": "Motor Trade (Road Risks) Insurance provides coverage only for vehicles, which are:",
+    "options": {
+      "A": "On the road",
+      "B": "Temporarily garaged",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 43,
+    "question": "No-Claim-Discount is applicable to all of the following types of Motor Insurance, except:",
+    "options": {
+      "A": "Private Motor Car Insurance",
+      "B": "Commercial Motor Vehicle Insurance",
+      "C": "Motorcycle Insurance",
+      "D": "Motor Trade Insurance"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 44,
+    "question": "Which of the following situations is covered by Institute Cargo Clause C?",
+    "options": {
+      "A": "Loss of package overboard",
+      "B": "Conveyance",
+      "C": "Jettison",
+      "D": "Earthquake"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 45,
+    "question": "In Marine Insurance, which of the following clauses covers malicious damage?",
+    "options": {
+      "A": "Institute Cargo Clause A",
+      "B": "Institute Cargo Clause B",
+      "C": "Institute Cargo Clause C",
+      "D": "None of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 46,
+    "question": "Which of the following is used when the insured wishes to effect a Marine Cargo Insurance policy, but does not have the sufficient details to effect the policy",
+    "options": {
+      "A": "Open cover",
+      "B": "Cover Note",
+      "C": "Letter of credit",
+      "D": "Certificate of Insurance"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 47,
+    "question": "Aviation Liability Insurance does NOT cover which type of liability?",
+    "options": {
+      "A": "Liability of airport owner for damage of aircrafts by others in the airport",
+      "B": "Passenger liability",
+      "C": "Property damage liability",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 48,
+    "question": "A contractor has taken up a Contractors All Risks (CAR) Insurance. He built a wall in a hurry, due to a tight schedule, which later turned out to be defective, and the wall collapsed onto another wall. The CAR insurance covers:",
+    "options": {
+      "A": "Damage to both walls",
+      "B": "Damage to the defective wall only",
+      "C": "Damage to the wall being damaged by the defective wall",
+      "D": "None of the above, because bad workmanship is not claimable under CAR Insurance"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 49,
+    "question": "Which of the following statements about Contractors All Risks (CAR) Insurance is false?",
+    "options": {
+      "A": "Under statutory law, it is compulsory for a contractor to take up CAR Insurance for any civil engineering project",
+      "B": "Both the principal and contractor have responsibilities under the contract",
+      "C": "It is available as a specific project policy or an annual policy",
+      "D": "It provides insurance coverage for construction materials stored at site"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 50,
+    "question": "If the Deductible of an insurance policy is RM3000 and the loss incurred is RM3000, how much is payable by the insurer?",
+    "options": {
+      "A": "RM0",
+      "B": "RM1500",
+      "C": "RM3000",
+      "D": "RM6000"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 51,
+    "question": "If the Deductible of an insurance policy is RM3000 and the loss incurred is RM9,000, how much is payable by the insurer?",
+    "options": {
+      "A": "RM0",
+      "B": "RM3000",
+      "C": "RM6000",
+      "D": "RM9000"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 52,
+    "question": "The practice of underwriting insurance based on past claims, is known as:",
+    "options": {
+      "A": "Claims rating",
+      "B": "Experience rating",
+      "C": "Historical rating",
+      "D": "Past rating"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 53,
+    "question": "It is mandatory for Takaful insurance to be compliant with:",
+    "options": {
+      "A": "Shariah",
+      "B": "Islamic law",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 54,
+    "question": "Which of the following is an example of Pure risk?",
+    "options": {
+      "A": "Being robbed",
+      "B": "Running a business",
+      "C": "Earthquake",
+      "D": "Driving a car"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 55,
+    "question": "Which of the following is NOT an example of Fundamental risk?",
+    "options": {
+      "A": "War",
+      "B": "Flood",
+      "C": "Driving a car",
+      "D": "Unemployment"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 56,
+    "question": "Which of the following types of insurance is commonly classified as a Contract of Indemnity?",
+    "options": {
+      "A": "Marine insurance",
+      "B": "Endowment insurance",
+      "C": "Fire Insurance",
+      "D": "Personal Accident Insurance"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 57,
+    "question": "Which of the following types of loss is NOT insurable?",
+    "options": {
+      "A": "Loss that is accidental",
+      "B": "Loss that is definite",
+      "C": "Loss that creates a burden",
+      "D": "Loss that happens to a large number of insureds at the same time"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 58,
+    "question": "What is a Peril?",
+    "options": {
+      "A": "An event or occurrence which causes a loss, an injury or damage",
+      "B": "An event or occurrence that creates or increases the risk of loss",
+      "C": "An event or occurrence whereby people, through their careless or irresponsible actions, create or increase the risk of loss",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 59,
+    "question": "In insurance, which of the following is NOT a type of hazard?",
+    "options": {
+      "A": "Moral hazard",
+      "B": "Physical hazard",
+      "C": "Accidental hazard",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 60,
+    "question": "Which of the following can arise from a situation whereby a person engineers a loss on purpose in order to make a false claim against an insurance company?",
+    "options": {
+      "A": "Moral hazard",
+      "B": "Anti-selection",
+      "C": "Adverse selection",
+      "D": "Negative selection"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 61,
+    "question": "Which of the following is NOT a method of risk control?",
+    "options": {
+      "A": "Avoidance",
+      "B": "Confine",
+      "C": "Retention",
+      "D": "Transfer"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 62,
+    "question": "Which of the following is a type of risk retention whereby one is aware of a risk and intentionally retains it, or a portion of it?",
+    "options": {
+      "A": "Active retention",
+      "B": "Passive retention",
+      "C": "Self rentention",
+      "D": "Insurance retention"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 63,
+    "question": "Which of the following is a method to use such that a risk and its potential financial consequences can be transferred to another party without the use of insurance?",
+    "options": {
+      "A": "Risk transfer",
+      "B": "Risk pooling",
+      "C": "Non-insurance transfer",
+      "D": "Non-insurance pooling"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 64,
+    "question": "The advantages of insurance is that it:",
+    "options": {
+      "A": "enhances the provision of credit facilities",
+      "B": "stimulates business enterprise",
+      "C": "encourages investments",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 65,
+    "question": "What is Subrogation?",
+    "options": {
+      "A": "The legal right to insure",
+      "B": "The legal right to recovery",
+      "C": "The real reason for the loss",
+      "D": "The amount of compensation"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 66,
+    "question": "Which of the following types of insurance contracts do not need proof of existence of insurable interest at the time that the policy is issued?",
+    "options": {
+      "A": "Non-life and non-marine contracts",
+      "B": "Life insurance",
+      "C": "Marine insurance",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 67,
+    "question": "An insurable interest does NOT exist in which of the following types of relationships?",
+    "options": {
+      "A": "Husband and wife",
+      "B": "Employee and employer",
+      "C": "Debtor and creditor",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 68,
+    "question": "The doctrine of utmost good faith imposes which of the following duties on the parties to the contract?",
+    "options": {
+      "A": "A duty not to misrepresent any matter relating to the insurance",
+      "B": "A duty to disclose all material facts relating to the contract",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 69,
+    "question": "Which of the following can be influenced by a Material Fact?",
+    "options": {
+      "A": "An underwriter’s decision to accept a risk",
+      "B": "Insurance premiums",
+      "C": "Terms and conditions of the insurance contract",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 70,
+    "question": "Which of the following types of facts must be disclosed in an insurance policy?",
+    "options": {
+      "A": "Facts of law",
+      "B": "Material facts",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "B"
+  },
+  {
+    "questionNumber": 71,
+    "question": "Duty of Disclosure commences at all of the following times, except?",
+    "options": {
+      "A": "Beginning of negotiations",
+      "B": "Inception of policy",
+      "C": "After inception of policy",
+      "D": "None of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 72,
+    "question": "Duty of disclosure arises under:",
+    "options": {
+      "A": "Common law",
+      "B": "The policy terms",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 73,
+    "question": "Duty of disclosure is only applicable to the:",
+    "options": {
+      "A": "Insured",
+      "B": "Insurer",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 74,
+    "question": "For a fact to be considered as a misrepresentation, it must:",
+    "options": {
+      "A": "induce the contract",
+      "B": "not be made by a party to the contract",
+      "C": "not cause some loss or disadvantage to the person who has relied upon it",
+      "D": "All of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 75,
+    "question": "Which of the following is NOT a type of misrepresentation?",
+    "options": {
+      "A": "Fraudulent misrepresentation",
+      "B": "Innocent misrepresentation",
+      "C": "Material misrepresentation",
+      "D": "Negligent misrepresentation"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 76,
+    "question": "A proposer applying for life insurance who says that he is in good health, even though he knows that he is suffering from a serious illness, is guilty of:",
+    "options": {
+      "A": "misrepresentation",
+      "B": "non-disclosure",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 77,
+    "question": "Fraudulent non-disclosure is also known as:",
+    "options": {
+      "A": "Concealment",
+      "B": "Mitigation",
+      "C": "Negligence",
+      "D": "Subrogation"
+    },
+    "answer": "A"
+  },
+  {
+    "questionNumber": 78,
+    "question": "If innocent misrepresentation is made by the insured, the insurer has the right to:",
+    "options": {
+      "A": "claim damages",
+      "B": "keep any premium paid",
+      "C": "allow the contract to stand",
+      "D": "All of the above"
+    },
+    "answer": "C"
+  },
+  {
+    "questionNumber": 79,
+    "question": "An insurer can refuse to pay a particular claim but at the same time allow the contract to stand only if:",
+    "options": {
+      "A": "The insured is guilty of fraudulent misrepresentation",
+      "B": "The insured is guilty of innocent misrepresentation",
+      "C": "Both of the above",
+      "D": "None of the above"
+    },
+    "answer": "D"
+  },
+  {
+    "questionNumber": 80,
+    "question": "Which of the following is a method by which an insurer can provide the insured with the necessary indemnity?",
+    "options": {
+      "A": "Repair",
+      "B": "Replacement",
+      "C": "Reinstatement",
+      "D": "All of the above"
+    },
+    "answer": "D"
+  }
+]
